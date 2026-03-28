@@ -1,0 +1,78 @@
+{
+  "os":  "Linux-6.8.0-58-generic-x86_64-with-glibc2.35",
+  "python":  "CPython 3.12.0",
+  "startedAt":  "2025-05-15T05:38:19.862128Z",
+  "program":  "<python with no main file>",
+  "email":  "xcx23@mails.tsinghua.edu.cn",
+  "root":  "/nfs/public/xcx/CellTok/tutorials",
+  "host":  "NSSE4408A",
+  "executable":  "/stor/xcx/anaconda3/envs/Llama/bin/python",
+  "cpu_count":  256,
+  "cpu_count_logical":  512,
+  "gpu":  "NVIDIA A100 80GB PCIe",
+  "gpu_count":  8,
+  "disk":  {
+    "/":  {
+      "total":  "3778773131264",
+      "used":  "2987183087616"
+    }
+  },
+  "memory":  {
+    "total":  "1622797803520"
+  },
+  "cpu":  {
+    "count":  256,
+    "countLogical":  512
+  },
+  "gpu_nvidia":  [
+    {
+      "name":  "NVIDIA A100 80GB PCIe",
+      "memoryTotal":  "85899345920",
+      "cudaCores":  6912,
+      "architecture":  "Ampere"
+    },
+    {
+      "name":  "NVIDIA A100 80GB PCIe",
+      "memoryTotal":  "85899345920",
+      "cudaCores":  6912,
+      "architecture":  "Ampere"
+    },
+    {
+      "name":  "NVIDIA A100 80GB PCIe",
+      "memoryTotal":  "85899345920",
+      "cudaCores":  6912,
+      "architecture":  "Ampere"
+    },
+    {
+      "name":  "NVIDIA A100 80GB PCIe",
+      "memoryTotal":  "85899345920",
+      "cudaCores":  6912,
+      "architecture":  "Ampere"
+    },
+    {
+      "name":  "NVIDIA A100 80GB PCIe",
+      "memoryTotal":  "85899345920",
+      "cudaCores":  6912,
+      "architecture":  "Ampere"
+    },
+    {
+      "name":  "NVIDIA A100 80GB PCIe",
+      "memoryTotal":  "85899345920",
+      "cudaCores":  6912,
+      "architecture":  "Ampere"
+    },
+    {
+      "name":  "NVIDIA A100 80GB PCIe",
+      "memoryTotal":  "85899345920",
+      "cudaCores":  6912,
+      "architecture":  "Ampere"
+    },
+    {
+      "name":  "NVIDIA A100 80GB PCIe",
+      "memoryTotal":  "85899345920",
+      "cudaCores":  6912,
+      "architecture":  "Ampere"
+    }
+  ],
+  "cudaVersion":  "12.8"
+}

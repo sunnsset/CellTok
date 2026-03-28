@@ -1,0 +1,17 @@
+{"time":"2025-05-15T13:38:19.869438117+08:00","level":"INFO","msg":"using version","core version":"0.19.1"}
+{"time":"2025-05-15T13:38:19.869470696+08:00","level":"INFO","msg":"created symlink","path":"/nfs/public/xcx/CellTok/tutorials/wandb/run-20250515_133819-5i9wpso9/logs/debug-core.log"}
+{"time":"2025-05-15T13:38:20.096314318+08:00","level":"INFO","msg":"created new stream","id":"5i9wpso9"}
+{"time":"2025-05-15T13:38:20.096367658+08:00","level":"INFO","msg":"stream: started","id":"5i9wpso9"}
+{"time":"2025-05-15T13:38:20.096594349+08:00","level":"INFO","msg":"handler: started","stream_id":"5i9wpso9"}
+{"time":"2025-05-15T13:38:20.09866428+08:00","level":"INFO","msg":"writer: Do: started","stream_id":"5i9wpso9"}
+{"time":"2025-05-15T13:38:20.09863772+08:00","level":"INFO","msg":"sender: started","stream_id":"5i9wpso9"}
+{"time":"2025-05-15T13:38:20.796630869+08:00","level":"INFO","msg":"Starting system monitor"}
+{"time":"2025-05-15T13:38:36.890541843+08:00","level":"INFO","msg":"Pausing system monitor"}
+{"time":"2025-05-15T13:38:47.530670191+08:00","level":"INFO","msg":"stream: closing","id":"5i9wpso9"}
+{"time":"2025-05-15T13:38:47.530847487+08:00","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2025-05-15T13:38:47.532037806+08:00","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2025-05-15T13:38:48.551342671+08:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-05-15T13:38:48.999252338+08:00","level":"INFO","msg":"handler: closed","stream_id":"5i9wpso9"}
+{"time":"2025-05-15T13:38:48.999323575+08:00","level":"INFO","msg":"writer: Close: closed","stream_id":"5i9wpso9"}
+{"time":"2025-05-15T13:38:48.999364607+08:00","level":"INFO","msg":"sender: closed","stream_id":"5i9wpso9"}
+{"time":"2025-05-15T13:38:49.001174737+08:00","level":"INFO","msg":"stream: closed","id":"5i9wpso9"}
